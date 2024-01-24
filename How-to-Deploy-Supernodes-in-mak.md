@@ -1,5 +1,5 @@
 # Introduction
-In MAK(mak_spos), only supernodes have the right to minting blocks and getting MAK coin rewards. In this wiki we will give you details on deploying a supernode. Additionally, a few recommendations are provided to increase security of the blockchain and the safety of your coins.
+In mak, only supernodes have the right to minting blocks and getting MAK coin rewards. In this wiki we will give you details on deploying a supernode. Additionally, a few recommendations are provided to increase security of the blockchain and the safety of your coins.
 
 # Preparation
 ## Supernode Hardware
