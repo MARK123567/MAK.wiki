@@ -55,8 +55,8 @@ There are two ways to prepare to node program file. Choose the solution as you w
 Download source code and Compile (Method 1)
 Download source code from GitHub.
 ```
-$ git clone https://github.com/tivalueproject/TiValue_spos.git
-$ cd TiValue_spos
+$ git clone https://github.com/tivalueproject/MAK.git
+$ cd MAK
 ```
 Then compile by SBT. If you want to compile TestNet mak node,
 ```
@@ -75,7 +75,7 @@ $ cp target/mak-all-*.jar ../mak-node/mak-all.jar
 $ cd ../mak-node
 ```
 ### Download compiled file (Method 2)
-If you do not want to compile souce code, you could download the lastest JAR from https://github.com/tivalueproject/TiValue_spos/releases as well.
+If you do not want to compile souce code, you could download the lastest JAR from https://github.com/tivalueproject/MAK/releases as well.
 
 Choose mak-[version].jar and save to your own path as you want.
 
