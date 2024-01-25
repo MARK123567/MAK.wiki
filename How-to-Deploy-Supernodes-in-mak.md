@@ -75,7 +75,7 @@ $ cp target/mak-all-*.jar ../mak-node/mak-all.jar
 $ cd ../mak-node
 ```
 ### Download compiled file (Method 2)
-If you do not want to compile souce code, you could download the lastest JAR from https://github.com/tivalueproject/MAK/releases as well.
+If you do not want to compile souce code, you could download the lastest JAR from https://github.com/MARK123567/MAK/releases as well.
 
 Choose mak-[version].jar and save to your own path as you want.
 
