@@ -55,7 +55,7 @@ There are two ways to prepare to node program file. Choose the solution as you w
 Download source code and Compile (Method 1)
 Download source code from GitHub.
 ```
-$ git clone https://github.com/tivalueproject/MAK.git
+$ git clone https://github.com/MARK123567/MAK.git
 $ cd MAK
 ```
 Then compile by SBT. If you want to compile TestNet mak node,
